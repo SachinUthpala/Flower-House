@@ -344,3 +344,7 @@ body.cursor-hover .cursor-ring { width: 55px; height: 55px; background: rgba(184
   .cart-table { min-width:760px; }
   .checkout-card { padding:22px; }
 }
+
+.btn2 { border-radius: 999px; font-weight: 400; padding: 7px 18px; }
+.btn-primary-custom2 { background: var(--accent); border: 1px solid #bb5225; color: white;}
+.btn-primary-custom2:hover { background: var(--primary-dark); border-color: var(--primary-dark); color: white;  }
