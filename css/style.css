@@ -140,7 +140,7 @@ p { color: var(--muted); }
 .story-copy p { max-width: 600px; }
 .lead-text { font-size: 1.03rem; }
 .rounded-image { border-radius: 20px; }
-.stats-section { background: var(--primary); color: white; padding: 70px 0; }
+.stats-section { background: var(--primary); color: white; padding: 50px 0; }
 .stat strong { display: block; font-size: clamp(2.5rem, 5vw, 4.4rem); font-family: "DM Serif Display", serif; font-weight: 400; }
 .stat span { color: #d9dfd4; font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
 
