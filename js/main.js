@@ -252,3 +252,45 @@ document.addEventListener("DOMContentLoaded", () => {
   renderCartPage();
   renderCheckout();
 })();
+
+
+
+// gallary 
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const filterButtons = document.querySelectorAll(".gallery-filters button");
+    const galleryItems = document.querySelectorAll(".gallery-item");
+
+    filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const filter = this.getAttribute("data-filter");
+
+            // Update active button
+            filterButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+            // Filter gallery
+            galleryItems.forEach(function (item) {
+
+                const category = item.getAttribute("data-category");
+
+                if (filter === "all" || category === filter) {
+                    item.classList.remove("hide");
+                } else {
+                    item.classList.add("hide");
+                }
+
+            });
+
+        });
+
+    });
+
+});
