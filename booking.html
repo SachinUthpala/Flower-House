@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Flower House | About Us</title>
+    <!-- Website Favicon -->
+         <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="img/webImage/logo.png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap + Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p>Flower House</p>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Fixed Navigation -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" aria-label="Furnora home"> <img src="./img/webImage/logo.png" style="width: 150px !important;" alt="logo"> </a>
+
+          <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+              
+              <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+              <li class="nav-item"><a class="nav-link" href="FlowerBouqutes.html">Flower Bouquets</a></li>
+              <li class="nav-item"><a class="nav-link" href="gallary.html">Gallary</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions d-flex align-items-center gap-3">
+              <a href="booking.html" class="btn2 btn-primary-custom2"> Make a Booking <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+  <!-- Page Hero -->
+      
+<!-- Page Hero -->
+<section class="page-hero" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)), url('./img/webImage/hero1.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+        <span class="eyebrow" style="color: #ffb41e !important; border: 2px solid #ffb41e; padding: 10px; border-radius: 50px;">About Flower House</span>
+        <h1 style="color: #fff !important;">Bringing beauty to every special moment.</h1>
+        <p style="color: #ffffffc7 !important;">Discover our passion for fresh flowers, creative floral designs, and elegant decorations that make your celebrations truly unforgettable.</p>
+    </div>
+</section>
+
+
+
+<br><br>
+
+      <!-- Trust strip -->
+      <section class="trust-strip">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3">
+                <i class="fa-solid fa-leaf"></i>
+                <span>Fresh & Natural Flowers</span>
+            </div>
+            <div class="col-6 col-lg-3">
+                <i class="fa-solid fa-heart"></i>
+                <span>Beautiful Floral Designs</span>
+            </div>
+            <div class="col-6 col-lg-3">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>All Special Occasions</span>
+            </div>
+            <div class="col-6 col-lg-3">
+                <i class="fa-solid fa-star"></i>
+                <span>Quality & Creativity</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- Booking Form -->
+        <section class="booking-section">
+
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <!-- Booking Form -->
+                    <div class="col-lg-8">
+
+                        <div class="booking-card">
+
+                            <div class="mb-4">
+
+                                <span class="eyebrow">Start Your Booking</span>
+
+                                <h3>Booking Details</h3>
+
+                                <p class="booking-subtitle">
+                                    Please fill in your event information below.
+                                </p>
+
+                            </div>
+
+
+                            <form id="bookingForm" action="sendBooking.php" method="POST">
+
+                                <!-- Personal Information -->
+
+                                <h5 class="mb-3">
+                                    <i class="fa-regular fa-user me-2"
+                                        style="color:var(--accent);"></i>
+                                    Your Information
+                                </h5>
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            Whose Event? *
+                                        </label>
+
+                                        <input type="text"
+                                            name="customer_name"
+                                            class="form-control"
+                                            placeholder="Enter your full name"
+                                            required>
+
+                                    </div>
+
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            Contact Number *
+                                        </label>
+
+                                        <input type="tel"
+                                            name="phone"
+                                            class="form-control"
+                                            placeholder="07XXXXXXXX"
+                                            pattern="[0-9+\-\s]{9,15}"
+                                            required>
+
+                                    </div>
+
+
+                                    <div class="col-12">
+
+                                        <label class="form-label">
+                                            Email Address
+                                        </label>
+
+                                        <input type="email"
+                                            name="email"
+                                            class="form-control"
+                                            placeholder="Enter your email address">
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-divider"></div>
+
+
+                                <!-- Event Information -->
+
+                                <h5 class="mb-3">
+                                    <i class="fa-regular fa-calendar-check me-2"
+                                        style="color:var(--accent);"></i>
+                                    Event Information
+                                </h5>
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            When is Your Event? *
+                                        </label>
+
+                                        <input type="date"
+                                            name="event_date"
+                                            id="event_date"
+                                            class="form-control"
+                                            required>
+
+                                    </div>
+
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            What is the Occasion? *
+                                        </label>
+
+                                        <select name="event_type"
+                                            class="form-control"
+                                            required>
+
+                                            <option value="">Select Event Type</option>
+
+                                            <option value="Wedding">Wedding</option>
+
+                                            <option value="Homecoming">Homecoming</option>
+
+                                            <option value="Engagement">Engagement</option>
+
+                                            <option value="Birthday">Birthday</option>
+
+                                            <option value="Anniversary">Anniversary</option>
+
+                                            <option value="Other">Other</option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <div class="col-12">
+
+                                        <label class="form-label">
+                                            Where is Your Event? *
+                                        </label>
+
+                                        <textarea name="event_location"
+                                            class="form-control"
+                                            rows="3"
+                                            placeholder="Enter your event location / venue address"
+                                            required></textarea>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="booking-divider"></div>
+
+
+                                <!-- Decoration Requirements -->
+
+                                <h5 class="mb-2">
+                                    <i class="fa-solid fa-wand-magic-sparkles me-2"
+                                        style="color:var(--accent);"></i>
+                                    Decoration Requirements
+                                </h5>
+
+                                <p class="booking-subtitle">
+                                    Select the decorations you would like us
+                                    to arrange for your special occasion.
+                                </p>
+
+
+                                <div class="booking-services">
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Poruwa">
+
+                                        <span>Poruwa</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Settee Back">
+
+                                        <span>Settee Back</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Head Table">
+
+                                        <span>Head Table</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Oil Lamp">
+
+                                        <span>Oil Lamp</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Entrance Decoration">
+
+                                        <span>Entrance Decoration</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Table Decorations">
+
+                                        <span>Table Decorations</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Cake Table">
+
+                                        <span>Cake Table</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Name Board">
+
+                                        <span>Name Board</span>
+
+                                    </label>
+
+
+                                    <label class="booking-service">
+
+                                        <input type="checkbox"
+                                            name="services[]"
+                                            value="Traditional Table">
+
+                                        <span>Traditional Table</span>
+
+                                    </label>
+
+                                </div>
+
+
+                                <!-- Package Price -->
+
+                                <div class="booking-price">
+
+                                    <span>Listed Decoration Package</span>
+
+                                    <strong>Rs. 80,000/-</strong>
+
+                                    <p>
+                                        Final pricing will be confirmed by
+                                        our team based on your requirements.
+                                    </p>
+
+                                </div>
+
+
+                                <div class="mt-4">
+
+                                    <label class="form-label">
+                                        Additional Requirements
+                                    </label>
+
+                                    <textarea name="additional_requirements"
+                                        class="form-control"
+                                        rows="4"
+                                        placeholder="Tell us about any additional decorations or special requests..."></textarea>
+
+                                </div>
+
+
+                                <!-- Submit -->
+
+                                <button type="submit"
+                                    class="btn btn-primary-custom booking-submit"
+                                    id="bookingSubmit">
+
+                                    Submit Booking Request
+
+                                    <i class="fa-solid fa-arrow-right ms-2"></i>
+
+                                </button>
+
+
+                                <p class="text-center mt-3 mb-0"
+                                    style="font-size:.75rem;">
+
+                                    <i class="fa-solid fa-shield-halved me-1"></i>
+
+                                    Your information will only be used
+                                    to contact you regarding your booking.
+
+                                </p>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Booking Information -->
+                    <div class="col-lg-4">
+
+                        <div class="booking-info">
+
+                            <span class="eyebrow">Flower House</span>
+
+                            <h3>Let's create something beautiful.</h3>
+
+                            <p>
+                                Every special moment deserves beautiful
+                                decorations. Share your ideas with us and
+                                let our team bring your dream celebration
+                                to life.
+                            </p>
+
+
+                            <div class="booking-info-item">
+
+                                <i class="fa-solid fa-calendar-check"></i>
+
+                                <div>
+
+                                    <strong>Book Your Special Day</strong>
+
+                                    <p>
+                                        Submit your event details and
+                                        preferred date.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="booking-info-item">
+
+                                <i class="fa-solid fa-phone"></i>
+
+                                <div>
+
+                                    <strong>Call Us</strong>
+
+                                    <p>
+                                        <a href="tel:0764069299">
+                                            076 406 9299
+                                        </a>
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="booking-info-item">
+
+                                <i class="fa-solid fa-globe"></i>
+
+                                <div>
+
+                                    <strong>Website</strong>
+
+                                    <p>Flowerhouse.lk</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="booking-info-item">
+
+                                <i class="fa-solid fa-heart"></i>
+
+                                <div>
+
+                                    <strong>Beautiful Decorations</strong>
+
+                                    <p>
+                                        Creative designs for your
+                                        unforgettable moments.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mt-5">
+
+                                <a href="https://wa.me/94764069299"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primary-custom w-100">
+
+                                    <i class="fa-brands fa-whatsapp me-2"></i>
+
+                                    Chat With Us
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+ 
+
+
+
+    </main>
+
+    <!-- Footer -->
+     <footer class="site-footer">
+    <div class="container">
+        <div class="row g-5">
+
+            <!-- Company Information -->
+            <div class="col-lg-4">
+                <a class="navbar-brand footer-brand" href="index.html">
+                    <img src="./img/webImage/logo.png"
+                         style="width: 150px !important;"
+                         alt="Flower House Logo">
+                </a>
+
+                <p class="footer-intro">
+                    Creating beautiful floral arrangements and elegant
+                    decorations to make your special moments unforgettable.
+                    Let us bring your dream celebrations to life.
+                </p>
+
+                <div class="socials">
+                    <a href="https://www.instagram.com/flowerhouse.lk?hvrq=dzJod2Nxa2g5eGg0" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1FTPdDUgCU/?mibextid=wwXIfr" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                   
+                    <a href="https://www.tiktok.com/@flowerhouse00?_r=1&_t=ZS-9C4hDMlKew5" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Our Services -->
+            <div class="col-6 col-lg-2">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-6 col-lg-2">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallary.html">Our Projects</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-lg-4">
+                <h4>Stay Connected</h4>
+                <p>
+                    Get floral inspiration, beautiful decoration ideas,
+                    and updates on our latest creations.
+                </p>
+
+                <form class="newsletter-form footer-form">
+                    <input type="email"
+                           class="form-control"
+                           placeholder="Email address"
+                           required>
+
+                    <button class="btn btn-light-custom" type="submit">
+                        Join
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <span>© 2026 Flower House. All rights reserved.</span>
+
+            <span>
+                Designed & Developed By : 
+                <a href="https://www.devtrixlabs.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   style="cursor: pointer; color: #ee875b !important; border-bottom: 1px solid #ee875b !important;">
+                    Devtrix Labs
+                </a>
+            </span>
+        </div>
+    </div>
+</footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
