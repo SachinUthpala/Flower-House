@@ -459,8 +459,44 @@ body.cursor-hover .cursor-ring { width: 55px; height: 55px; background: rgba(184
    RESPONSIVE HORIZONTAL OVERFLOW FIX
 ===================================== */
 
-
 @media (max-width: 767.98px) {
+
+    
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.container,
+.container-fluid {
+    max-width: 100%;
+}
+
+/* Prevent grid and flex items from expanding */
+.row,
+[class*="col-"],
+.hero-grid,
+.story-grid,
+.category-grid,
+.newsletter-card,
+.checkout-grid {
+    min-width: 0;
+}
+
 
     .hero-grid,
     .story-grid,
