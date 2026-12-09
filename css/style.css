@@ -450,3 +450,99 @@ body.cursor-hover .cursor-ring { width: 55px; height: 55px; background: rgba(184
         font-size: 12px;
     }
 }
+
+
+
+
+/* responsive */
+/* =====================================
+   RESPONSIVE HORIZONTAL OVERFLOW FIX
+===================================== */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.container,
+.container-fluid {
+    max-width: 100%;
+}
+
+/* Prevent grid and flex items from expanding */
+.row,
+[class*="col-"],
+.hero-grid,
+.story-grid,
+.category-grid,
+.newsletter-card,
+.checkout-grid {
+    min-width: 0;
+}
+
+@media (max-width: 767.98px) {
+
+    .hero-grid,
+    .story-grid,
+    .category-grid,
+    .newsletter-card,
+    .checkout-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-copy,
+    .hero-visual,
+    .story-copy,
+    .story-image {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .hero-section,
+    .section-pad,
+    .page-hero,
+    .shop-section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+        overflow-wrap: break-word;
+    }
+
+    .newsletter-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .newsletter-form input {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .testimonial-card {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .floating-card {
+        max-width: calc(100% - 28px);
+    }
+}
